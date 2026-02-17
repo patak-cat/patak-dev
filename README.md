@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Hey! My name is [Matias Capeletto](https://patak.dev/). I'm an Open Source developer. Your support means a lot to me, and allows me to focus on helping the ecosystem wherever I see a good opportunity. Thank you!
+Hey! My name is [Matias Capeletto](https://patak.dev/). I'm an Open Source Adventurer. Your support means a lot to me, and allows me to focus on helping the ecosystem wherever I see a good opportunity. Thank you!
 
 If you work for a company, and have doubts about what it means to sponsor me taking one of the top tiers, please reach out and let's talk on [bluesky @patak.dev](https://bsky.app/profile/patak.dev) or [discord](https://chat.npmx.dev). Support from companies is fundamental for independent Open Source developers, and ensure I'll will be able to continue working on npmx and other projects long-term.
 
