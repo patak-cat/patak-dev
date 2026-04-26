@@ -1,8 +1,8 @@
 ### Hi there 👋
 
-Hey! My name is [Matias Capeletto](https://patak.dev/). I'm an Open Source Adventurer. Your support means a lot to me, and allows me to focus on helping the ecosystem wherever I see a good opportunity. Thank you!
+Hey! My name is [Matias Capeletto](https://patak.cat/). I'm an Open Source Adventurer. Your support means a lot to me, and allows me to focus on helping the ecosystem wherever I see a good opportunity. Thank you!
 
-If you work for a company, and have doubts about what it means to sponsor me taking one of the top tiers, please reach out and let's talk on [bluesky @patak.dev](https://bsky.app/profile/patak.dev) or [discord](https://chat.npmx.dev). Support from companies is fundamental for independent Open Source developers, and ensure I'll will be able to continue working on npmx and other projects long-term.
+If you work for a company, and have doubts about what it means to sponsor me taking one of the top tiers, please reach out and let's talk on [bluesky @patak.dev](https://bsky.app/profile/patak.cat) or [discord](https://chat.npmx.dev). Support from companies is fundamental for independent Open Source developers, and ensure I'll will be able to continue working on npmx and other projects long-term.
 
 I'm one of the Project Stewards of [npmx](https://npmx.dev), together with [Daniel Roe](https://roe.dev). We're building a modern browser for the npm registry with an ever growing community of kind souls. We've made a lot of progress in a very short amount of time, and we have big plans for the project. Apart from helping define the long-term vision and direction of the project, I'm focused on fostering the healthy grow of our community and on outreach efforts. I'm working to encourage others to participate, helping them get started, and making sure our team has all the resources they need to have a great open source experience while building npmx.
 
